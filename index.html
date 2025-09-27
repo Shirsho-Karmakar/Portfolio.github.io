@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <!-- Fonts for hacker/code vibe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+
+  <header>
+    <nav>
+      <div class="logo-bar">
+        <!-- Swap logo.png with your logo graphic -->
+        <img src="logo.jpg" alt="Your Logo" class="site-logo"/>
+        <span class="logo-name">Shirsho Karmakar</span>
+      </div>
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#qualifications" class="nav-link">Qualifications</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <h1>
+          <span class="terminal-prompt">user@portfolio:~$</span>
+          <br>Hi, I'm <span class="hacker-gradient">Shirsho Karmakar</span>
+        </h1>
+        <div class="typewriter"></div>
+        <p class="terminal-desc">// Web Hacker & Creative Engineer</p>
+        <a href="#projects" class="cta">View Projects</a>
+      </div>
+    </section>
+
+    <section id="about" class="section animated-section fade-in-up">
+      <h2>About Me</h2>
+      <div class="about-flex">
+        <img src="ssss.jpg" alt="Profile Picture" class="profile-pic" loading="lazy" />
+        <div>
+          <p>
+            <span class="code-block">print("I hack the web")</span>
+            <br>
+            Obsessed with coding, clean UI, and green glow. Turning caffeine & code into fast, creative products.
+          </p>
+          <ul class="about-highlights">
+            <li>💾 Security-aware & terminal savvy</li>
+            <li>🚦 Fast, pixel-perfect hacker UX</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="qualifications" class="section animated-section fade-in-left">
+      <h2>Qualifications</h2>
+      <div class="qualifications-cards">
+        <div class="qualification-block">
+          <span class="qual-degree">Higher Secondary</span>
+          <div>
+            <span class="qual-institution">DAV School, Siliguri</span> · <span class="qual-year">2024</span>
+          </div>
+        </div>
+        <div class="qualification-block">
+          <span class="qual-degree">B.tech in Computer Science</span>
+          <div>
+            <span class="qual-institution">Siliguri Institute of Technology</span> · <span class="qual-year">2028</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section animated-section fade-in-right">
+      <h2>Certifications</h2>
+      <div class="certifications-badges">
+        <div class="cert-badge">
+          <span>Certified Ethical Hacker</span>
+          <div class="cert-meta">
+            <span class="cert-issuer">EC-Council</span>
+            <span class="cert-year">2025</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">See Certificate</a>
+        </div>
+        <div class="cert-badge">
+          <span>Google Cybersecurity Professional</span>
+          <div class="cert-meta">
+            <span class="cert-issuer">Google</span>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" target="_blank" rel="noopener">See Certificate</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section animated-section fade-in-up">
+      <h2>Skills</h2>
+      <div class="skills-graph">
+        <div class="skill"><span>Python</span><div class="graph"><div class="fill" style="--bar:93%"></div></div></div>
+        <div class="skill"><span>JavaScript</span><div class="graph"><div class="fill" style="--bar:91%"></div></div></div>
+        <div class="skill"><span>Linux</span><div class="graph"><div class="fill" style="--bar:90%"></div></div></div>
+        <div class="skill"><span>React</span><div class="graph"><div class="fill" style="--bar:50%"></div></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section animated-section fade-in-right">
+      <h2>Projects</h2>
+      <div class="projects-deck">
+        <div class="project-card shimmer" tabindex="0">
+          <div class="project-img"></div>
+          <div>
+            <h3>Cerebra</h3>
+            <p>All AI agents in one place. Just put the API key and keep it running</p>
+            <a href="#" target="_blank" rel="noopener">Live Demo</a>
+          </div>
+        </div>
+        <div class="project-card shimmer" tabindex="0">
+          <div class="project-img"></div>
+          <div>
+            <h3>Image Compror</h3>
+            <p>Resize and change the resolution of your image and also change the format of it all in one place.</p>
+            <a href="#" target="_blank" rel="noopener">See Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section animated-section fade-in-up">
+      <h2>Timeline</h2>
+      <div class="timeline-modern">
+        <div class="timeline-event">
+          <span class="dot"></span>
+          <div>
+            <span class="date">2021</span>
+            <span class="desc">Started coding in Linux</span>
+          </div>
+        </div>
+        <div class="timeline-event">
+          <span class="dot"></span>
+          <div>
+            <span class="date">2024</span>
+            <span class="desc">Got Into B.tech</span>
+          </div>
+        </div>
+        <div class="timeline-event">
+          <span class="dot"></span>
+          <div>
+            <span class="date">2028</span>
+            <span class="desc">CS Degree + Published 3 OSS Tools</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section animated-section fade-in-bottom">
+      <h2>Testimonials</h2>
+      <div class="testimonials-deck">
+        <div class="testimonial-block active">
+          <div class="block-quote">
+            <p>“Transforms complex challenges into seamless web solutions—always delivers with energy, creativity, and precision. My project ran smoother and looked sharper than I imagined.”</p>
+            <span class="author">— Priya Verma, Project Collaborator</span>
+          </div>
+        </div>
+        <div class="testimonial-block">
+          <div class="block-quote">
+            <p>“Incredible technical skills paired with a hands-on, problem-solving mindset. From web design to cybersecurity, consistently produces results that exceed expectations.”</p>
+            <span class="author">—  Rahul S., CTF Team Member</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section animated-section fade-in-up">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        <input type="text" id="name" name="name" required placeholder="Your Name" />
+        <input type="email" id="email" name="email" required placeholder="Your Email" />
+        <textarea id="message" name="message" required placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-feedback" aria-live="polite"></p>
+      <button id="copy-email" type="button">Copy Email 📋</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Shirsho Karmakar &mdash; All rights reserved.</p>
+  </footer>
+
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
